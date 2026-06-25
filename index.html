@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kathy — Graphic Designer with 5 years of experience. Branding, UI design, and visual storytelling.">
+  <title>Kathy | Graphic Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav__logo">Kathy<span>.</span></a>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#home" class="nav__link active">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#portfolio" class="nav__link">Portfolio</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero__bg"></div>
+      <div class="container hero__container">
+        <div class="hero__content animate-on-scroll">
+          <p class="hero__eyebrow">Graphic Designer</p>
+          <h1 class="hero__title">Hi, I'm <span class="text-gradient">Kathy</span></h1>
+          <p class="hero__subtitle">I craft bold visuals, thoughtful brands, and designs that connect with people — backed by <strong>5 years</strong> of creative experience.</p>
+          <div class="hero__actions">
+            <a href="#portfolio" class="btn btn--primary">View My Work</a>
+            <a href="#contact" class="btn btn--outline">Get In Touch</a>
+          </div>
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <span class="hero__stat-number" data-count="5">0</span>
+              <span class="hero__stat-label">Years Experience</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-number" data-count="80">0</span>
+              <span class="hero__stat-label">Projects Done</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-number" data-count="45">0</span>
+              <span class="hero__stat-label">Happy Clients</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__image-wrapper animate-on-scroll animate-delay-2">
+          <div class="hero__image-frame">
+            <img
+              src="assets/kathy-hero.png"
+              alt="Kathy, graphic designer, presenting her portfolio"
+              class="hero__image"
+              loading="eager"
+            >
+          </div>
+          <div class="hero__badge">
+            <span class="hero__badge-icon">✦</span>
+            <span>5 Years<br>Experience</span>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="hero__scroll" aria-label="Scroll down">
+        <span class="hero__scroll-dot"></span>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section class="about section" id="about">
+      <div class="container about__container">
+        <div class="about__image-col animate-on-scroll">
+          <div class="about__image-stack">
+            <img
+              src="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=600"
+              alt="Creative workspace with design tools"
+              class="about__img about__img--main"
+              loading="lazy"
+            >
+            <img
+              src="https://images.pexels.com/photos/1181676/pexels-photo-1181676.jpeg?auto=compress&cs=tinysrgb&w=400"
+              alt="Kathy presenting design work"
+              class="about__img about__img--secondary"
+              loading="lazy"
+            >
+          </div>
+        </div>
+        <div class="about__content animate-on-scroll animate-delay-1">
+          <span class="section__tag">About Me</span>
+          <h2 class="section__title">Designing with purpose &amp; passion</h2>
+          <p class="about__text">
+            I'm Kathy, a graphic designer with five years of experience turning ideas into memorable visual experiences. From brand identities to digital interfaces, I blend creativity with strategy to help businesses stand out.
+          </p>
+          <p class="about__text">
+            My approach is collaborative and detail-driven — I listen first, sketch boldly, and refine until every pixel feels right. When I'm not designing, you'll find me exploring typography, color theory, and the latest design trends.
+          </p>
+          <ul class="about__highlights">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+              Brand Identity &amp; Logo Design
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+              UI/UX &amp; Web Design
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+              Print &amp; Marketing Collateral
+            </li>
+          </ul>
+          <a href="#contact" class="btn btn--primary">Let's Collaborate</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills section section--alt" id="skills">
+      <div class="container">
+        <div class="section__header animate-on-scroll">
+          <span class="section__tag">Expertise</span>
+          <h2 class="section__title">Skills &amp; Tools</h2>
+          <p class="section__desc">A versatile toolkit honed over five years of professional design work.</p>
+        </div>
+        <div class="skills__grid">
+          <article class="skill-card animate-on-scroll">
+            <div class="skill-card__icon">
+              <img src="https://images.pexels.com/photos/6444/pencil-typography-black-design.jpg?auto=compress&cs=tinysrgb&w=200" alt="" loading="lazy">
+            </div>
+            <h3>Brand Design</h3>
+            <p>Logos, style guides, and cohesive brand systems that tell your story.</p>
+            <div class="skill-card__bar"><span style="--progress: 95%"></span></div>
+          </article>
+          <article class="skill-card animate-on-scroll animate-delay-1">
+            <div class="skill-card__icon">
+              <img src="https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=200" alt="" loading="lazy">
+            </div>
+            <h3>Digital Design</h3>
+            <p>Websites, social media graphics, and digital campaigns that convert.</p>
+            <div class="skill-card__bar"><span style="--progress: 90%"></span></div>
+          </article>
+          <article class="skill-card animate-on-scroll animate-delay-2">
+            <div class="skill-card__icon">
+              <img src="https://images.pexels.com/photos/1626481/pexels-photo-1626481.jpeg?auto=compress&cs=tinysrgb&w=200" alt="" loading="lazy">
+            </div>
+            <h3>Illustration</h3>
+            <p>Custom illustrations and icons that add personality to every project.</p>
+            <div class="skill-card__bar"><span style="--progress: 85%"></span></div>
+          </article>
+          <article class="skill-card animate-on-scroll animate-delay-3">
+            <div class="skill-card__icon">
+              <img src="https://images.pexels.com/photos/6476589/pexels-photo-6476589.jpeg?auto=compress&cs=tinysrgb&w=200" alt="" loading="lazy">
+            </div>
+            <h3>Typography</h3>
+            <p>Thoughtful type pairings and layouts that elevate readability and style.</p>
+            <div class="skill-card__bar"><span style="--progress: 92%"></span></div>
+          </article>
+        </div>
+        <div class="skills__tools animate-on-scroll">
+          <span class="skills__tools-label">Tools I use daily</span>
+          <div class="skills__tools-list">
+            <span class="tool-tag">Adobe Illustrator</span>
+            <span class="tool-tag">Photoshop</span>
+            <span class="tool-tag">Figma</span>
+            <span class="tool-tag">InDesign</span>
+            <span class="tool-tag">After Effects</span>
+            <span class="tool-tag">Procreate</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section class="portfolio section" id="portfolio">
+      <div class="container">
+        <div class="section__header animate-on-scroll">
+          <span class="section__tag">Portfolio</span>
+          <h2 class="section__title">Selected Work</h2>
+          <p class="section__desc">A glimpse into recent projects across branding, digital, and print.</p>
+        </div>
+        <div class="portfolio__filters animate-on-scroll">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="branding">Branding</button>
+          <button class="filter-btn" data-filter="digital">Digital</button>
+          <button class="filter-btn" data-filter="print">Print</button>
+        </div>
+        <div class="portfolio__grid">
+          <article class="portfolio-card animate-on-scroll" data-category="branding">
+            <div class="portfolio-card__image">
+              <img src="https://images.pexels.com/photos/6224/hands-people-woman-working.jpg?auto=compress&cs=tinysrgb&w=600" alt="Bloom Studio brand identity project" loading="lazy">
+              <div class="portfolio-card__overlay">
+                <span class="portfolio-card__category">Branding</span>
+                <h3>Bloom Studio</h3>
+                <p>Complete brand identity for a wellness startup.</p>
+              </div>
+            </div>
+          </article>
+          <article class="portfolio-card animate-on-scroll animate-delay-1" data-category="digital">
+            <div class="portfolio-card__image">
+              <img src="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Nova App UI design" loading="lazy">
+              <div class="portfolio-card__overlay">
+                <span class="portfolio-card__category">Digital</span>
+                <h3>Nova App UI</h3>
+                <p>Mobile app interface design and design system.</p>
+              </div>
+            </div>
+          </article>
+          <article class="portfolio-card animate-on-scroll animate-delay-2" data-category="print">
+            <div class="portfolio-card__image">
+              <img src="https://images.pexels.com/photos/7688336/pexels-photo-7688336.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Artisan Coffee packaging design" loading="lazy">
+              <div class="portfolio-card__overlay">
+                <span class="portfolio-card__category">Print</span>
+                <h3>Artisan Coffee</h3>
+                <p>Packaging and label design for a craft roaster.</p>
+              </div>
+            </div>
+          </article>
+          <article class="portfolio-card animate-on-scroll" data-category="branding">
+            <div class="portfolio-card__image">
+              <img src="https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Luxe Fashion brand campaign" loading="lazy">
+              <div class="portfolio-card__overlay">
+                <span class="portfolio-card__category">Branding</span>
+                <h3>Luxe Fashion</h3>
+                <p>Visual identity and campaign art direction.</p>
+              </div>
+            </div>
+          </article>
+          <article class="portfolio-card animate-on-scroll animate-delay-1" data-category="digital">
+            <div class="portfolio-card__image">
+              <img src="https://images.pexels.com/photos/7130469/pexels-photo-7130469.jpeg?auto=compress&cs=tinysrgb&w=600" alt="TechFlow website redesign" loading="lazy">
+              <div class="portfolio-card__overlay">
+                <span class="portfolio-card__category">Digital</span>
+                <h3>TechFlow Website</h3>
+                <p>Full website redesign for a SaaS company.</p>
+              </div>
+            </div>
+          </article>
+          <article class="portfolio-card animate-on-scroll animate-delay-2" data-category="print">
+            <div class="portfolio-card__image">
+              <img src="https://images.pexels.com/photos/761550/pexels-photo-761550.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Annual report editorial design" loading="lazy">
+              <div class="portfolio-card__overlay">
+                <span class="portfolio-card__category">Print</span>
+                <h3>Annual Report</h3>
+                <p>Editorial layout and infographic design.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services section section--alt">
+      <div class="container">
+        <div class="section__header animate-on-scroll">
+          <span class="section__tag">Services</span>
+          <h2 class="section__title">What I Offer</h2>
+        </div>
+        <div class="services__grid">
+          <article class="service-item animate-on-scroll">
+            <span class="service-item__number">01</span>
+            <h3>Brand Identity</h3>
+            <p>Logo design, color palettes, typography, and brand guidelines that define who you are.</p>
+          </article>
+          <article class="service-item animate-on-scroll animate-delay-1">
+            <span class="service-item__number">02</span>
+            <h3>Web &amp; UI Design</h3>
+            <p>Responsive websites and app interfaces designed for beauty and usability.</p>
+          </article>
+          <article class="service-item animate-on-scroll animate-delay-2">
+            <span class="service-item__number">03</span>
+            <h3>Marketing Design</h3>
+            <p>Social media kits, ads, brochures, and presentations that drive engagement.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section" id="contact">
+      <div class="container contact__container">
+        <div class="contact__info animate-on-scroll">
+          <span class="section__tag">Contact</span>
+          <h2 class="section__title">Let's create something amazing</h2>
+          <p class="contact__text">Have a project in mind? I'd love to hear about it. Drop me a message and let's bring your vision to life.</p>
+          <div class="contact__details">
+            <a href="mailto:hello@kathydesigns.com" class="contact__detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              hello@kathydesigns.com
+            </a>
+            <span class="contact__detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              San Francisco, CA
+            </span>
+          </div>
+          <div class="contact__social">
+            <a href="#" aria-label="Instagram">Instagram</a>
+            <a href="#" aria-label="Behance">Behance</a>
+            <a href="#" aria-label="Dribbble">Dribbble</a>
+            <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          </div>
+        </div>
+        <form class="contact__form animate-on-scroll animate-delay-1" id="contact-form">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <a href="#home" class="footer__logo">Kathy<span>.</span></a>
+      <p class="footer__copy">&copy; 2026 Kathy. Graphic Designer. All rights reserved.</p>
+      <p class="footer__credit">Images from <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
